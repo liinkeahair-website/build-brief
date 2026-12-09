@@ -10,7 +10,6 @@ import {
   UtensilsCrossed,
 } from 'lucide-react'
 import { fullAddress, restaurant } from '@/config/restaurant'
-import { HalloweenDeco } from '@/components/halloween-deco'
 import { HeroSlideshow } from '@/components/hero-slideshow'
 
 const featuredDishes = [
@@ -68,7 +67,6 @@ export default function Page() {
       <main id="accueil">
         <section className="hero-section">
           <HeroSlideshow />
-          <HalloweenDeco />
           <div className="hero-copy">
             <p className="eyebrow eyebrow-light">Cuisine fusion créole · Laval</p>
             <h1>Saveurs créoles<br />au goût d&apos;ici.</h1>
